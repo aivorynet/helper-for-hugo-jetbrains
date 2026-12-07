@@ -86,7 +86,7 @@ We are a young plugin. Bug reports and ideas are welcome.
 
 ## Documentation
 
-- [Tutorials](https://plugins.jetbrains.com/plugin/index?xmlId=net.aivory.helper.hugo): open the Tutorials tab on the Marketplace page
+- [Tutorials](https://plugins.jetbrains.com/plugin/37134-helper-for-hugo/tutorials) on the Marketplace
 
 ## Videos
 
